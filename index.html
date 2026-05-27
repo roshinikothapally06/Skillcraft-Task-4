@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Advanced To-Do Web App</title>
+
+  <!-- Google Fonts -->
+
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Background Blur -->
+
+  <div class="background-circle one"></div>
+  <div class="background-circle two"></div>
+
+  <!-- Main Container -->
+
+  <main class="app-container">
+
+    <!-- Heading -->
+
+    <div class="top-section">
+
+      <h1>
+        TO-DO WEB APP
+      </h1>
+
+      <p>
+        Organize your daily tasks efficiently
+      </p>
+
+    </div>
+
+    <!-- Input Box -->
+
+    <section class="task-box">
+
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter your task..."
+      >
+
+      <div class="date-time">
+
+        <input
+          type="date"
+          id="taskDate"
+        >
+
+        <input
+          type="time"
+          id="taskTime"
+        >
+
+      </div>
+
+      <button id="addTaskBtn">
+        + Add Task
+      </button>
+
+    </section>
+
+    <!-- Filters -->
+
+    <section class="filter-section">
+
+      <button data-filter="all"
+              class="active-filter">
+        All
+      </button>
+
+      <button data-filter="active">
+        Active
+      </button>
+
+      <button data-filter="completed">
+        Completed
+      </button>
+
+    </section>
+
+    <!-- Task List -->
+
+    <section>
+
+      <ul id="taskList"></ul>
+
+    </section>
+
+  </main>
+
+  <!-- JavaScript -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

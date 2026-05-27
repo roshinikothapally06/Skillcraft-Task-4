@@ -1,0 +1,401 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:'Poppins', sans-serif;
+
+  background:#0f172a;
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  overflow:hidden;
+
+  position:relative;
+
+  color:white;
+
+}
+
+/* Background Design */
+
+.background-circle{
+
+  position:absolute;
+
+  border-radius:50%;
+
+  filter:blur(100px);
+
+  opacity:0.4;
+
+}
+
+.one{
+
+  width:300px;
+  height:300px;
+
+  background:#06b6d4;
+
+  top:-50px;
+  left:-50px;
+
+}
+
+.two{
+
+  width:350px;
+  height:350px;
+
+  background:#3b82f6;
+
+  bottom:-80px;
+  right:-80px;
+
+}
+
+/* App Container */
+
+.app-container{
+
+  width:90%;
+  max-width:650px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(15px);
+
+  border:1px solid rgba(255,255,255,0.1);
+
+  border-radius:25px;
+
+  padding:35px;
+
+  box-shadow:0 8px 30px rgba(0,0,0,0.3);
+
+  position:relative;
+
+  z-index:2;
+
+}
+
+/* Heading */
+
+.top-section{
+
+  text-align:center;
+
+  margin-bottom:30px;
+
+}
+
+.top-section h1{
+
+  font-size:2.5rem;
+
+  font-weight:700;
+
+  letter-spacing:2px;
+
+}
+
+.top-section p{
+
+  margin-top:8px;
+
+  color:#cbd5e1;
+
+}
+
+/* Task Box */
+
+.task-box{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:15px;
+
+}
+
+.task-box input{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:12px;
+
+  background:rgba(255,255,255,0.1);
+
+  color:white;
+
+  font-size:1rem;
+
+}
+
+.task-box input::placeholder{
+
+  color:#cbd5e1;
+
+}
+
+/* Date Time */
+
+.date-time{
+
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:15px;
+
+}
+
+/* Add Button */
+
+#addTaskBtn{
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:linear-gradient(
+    135deg,
+    #06b6d4,
+    #2563eb
+  );
+
+  color:white;
+
+  font-size:1rem;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+#addTaskBtn:hover{
+
+  transform:translateY(-2px);
+
+  opacity:0.9;
+
+}
+
+/* Filter Buttons */
+
+.filter-section{
+
+  display:flex;
+
+  gap:10px;
+
+  margin:25px 0;
+
+}
+
+.filter-section button{
+
+  flex:1;
+
+  padding:12px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:rgba(255,255,255,0.08);
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+.filter-section button:hover{
+
+  background:#2563eb;
+
+}
+
+.active-filter{
+
+  background:#2563eb !important;
+
+}
+
+/* Task List */
+
+#taskList{
+
+  list-style:none;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:15px;
+
+}
+
+/* Task Item */
+
+.task-item{
+
+  background:rgba(255,255,255,0.08);
+
+  border-radius:15px;
+
+  padding:18px;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  gap:20px;
+
+  animation:fadeIn 0.4s ease;
+
+}
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+.task-content h3{
+
+  margin-bottom:5px;
+
+  font-size:1.1rem;
+
+}
+
+.task-content p{
+
+  font-size:0.9rem;
+
+  color:#cbd5e1;
+
+}
+
+/* Completed Task */
+
+.completed h3{
+
+  text-decoration:line-through;
+
+  opacity:0.6;
+
+}
+
+/* Action Buttons */
+
+.actions{
+
+  display:flex;
+
+  gap:10px;
+
+}
+
+.actions button{
+
+  border:none;
+
+  padding:10px 12px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  color:white;
+
+  transition:0.3s;
+
+}
+
+/* Buttons */
+
+.complete-btn{
+
+  background:#16a34a;
+
+}
+
+.edit-btn{
+
+  background:#f59e0b;
+
+}
+
+.delete-btn{
+
+  background:#ef4444;
+
+}
+
+.complete-btn:hover,
+.edit-btn:hover,
+.delete-btn:hover{
+
+  transform:scale(1.05);
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .app-container{
+
+    padding:25px;
+
+  }
+
+  .task-item{
+
+    flex-direction:column;
+    align-items:flex-start;
+
+  }
+
+  .actions{
+
+    width:100%;
+
+    justify-content:flex-end;
+
+  }
+
+}
